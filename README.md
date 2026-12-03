@@ -43,15 +43,3 @@ Outside academics, I enjoy competitive programming, game development, playing fo
     <img src="https://img.shields.io/badge/WEBSITE-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
   </a>
 </p>
-
----
-
-<p align="center">
-  <img src="Leetcode_Consistency.png" alt="Consistency is the key">
-</p>
-
-<p align="center">
-  <i>"Small steps every day lead to big results."</i>
-</p>
-
----
